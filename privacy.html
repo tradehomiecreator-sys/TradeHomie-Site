@@ -1,84 +1,96 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>TradeHomie — Privacy Policy</title>
 <meta name="description" content="What TradeHomie collects, what it never collects, and how your data is handled." />
 <link rel="icon" type="image/png" href="./icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
 
 <header class="nav-bar">
   <div class="container">
-    <a class="nav-brand" href="./">
+    <a class="nav-brand" href="./index.html">
       <img src="./icon.png" alt="" width="28" height="28" />
       TradeHomie
     </a>
     <nav class="nav-links">
-      <a class="nav-link" href="./#features">Features</a>
-      <a class="nav-link" href="./privacy.html">Privacy</a>
+      <a class="nav-link" href="./index.html#features">Features</a>
+      <a class="nav-link" href="./index.html#pricing">Pricing</a>
+      <a class="nav-link" href="./privacy.html" aria-current="page">Privacy</a>
       <a class="nav-link" href="./terms.html">Terms</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="#" rel="noopener">Add to Chrome</a>
+    <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tradehomie/cdonmpfieokbhbcaidkfljmnjfkfkbfc" rel="noopener">Add to Chrome</a>
   </div>
 </header>
 
-<div class="container legal-content">
-  <a class="back-link" href="./">← TradeHomie</a>
+<main id="content" tabindex="-1" class="container legal-content">
+  <a class="back-link" href="./index.html">← TradeHomie</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: October 2, 2026</p>
+  <p class="updated">Last updated December 20, 2026</p>
+  <p>This policy covers the TradeHomie website and Chrome extension. The version 2 preview describes the upcoming journal and subscription features.</p>
+  <h2>Chart access and screenshots</h2>
+  <p>The 2.3.4 local preview uses manual symbol and timeframe entry and lets you attach images you have permission to use. Earlier builds may read the visible chart symbol and timeframe or capture a chart on request. Screenshots are saved locally in Chrome and excluded from journal sync. Copies you export may contain sensitive information.</p>
 
-  <p>This policy explains what TradeHomie ("we", "us") collects when you use the TradeHomie Chrome extension, and — just as importantly — what we deliberately never collect.</p>
-
-  <h2>Screenshots never leave your device</h2>
-  <p>Chart screenshots you capture inside TradeHomie are stored only in your browser's local storage, on your own device. We never upload them, never see them, and they never touch our servers. If you use TradeHomie on a different computer, screenshots from your other device won't be there — that's intentional, not a bug.</p>
-
-  <h2>What we do store</h2>
-  <p>To run the checklist, journal, and subscription features, the following is stored in our database, protected so that only you can read your own data:</p>
-  <ul>
-    <li>Your email address, used only to sign you in with a one-time code — no password.</li>
-    <li>Your custom checklist rules (Entry Rules, Risk Management).</li>
-    <li>Your journal entries: the symbol and direction you logged, your strategy notes, which checklist rules were checked at the time, any override declaration or skip reason, your calculator inputs, and any outcome you record (win/loss/breakeven/partial, notes, P&amp;L).</li>
-    <li>A reference id linking a journal entry to its screenshots on your device — just a pointer, never the image itself.</li>
-    <li>Your trial and subscription status, computed and controlled only by our server — the extension itself can never change this.</li>
-  </ul>
+  <h2>Local journals and cloud sync</h2>
+  <p>In version 2, local journals stay in your Chrome profile. Signing in opens a separate journal. If you choose Sync journal, the upload includes account journal records, including Trash, strategies, custom fields, playbook notes and risk account settings. Screenshots and unfinished drafts stay on your device. A downloaded backup can include images, so keep it private.</p>
+  <p>Sign-in lasts for the browser session by default. If you select Remember me, TradeHomie stores your account ID, encrypted refresh token and a non-exportable encryption key in the extension’s IndexedDB on this device so it can sign you in again after Chrome restarts. These credentials are excluded from journal backups and sync. You can forget the saved login in Account under Device privacy &amp; storage. Signing out removes the saved login and leaves the account cache on this device. Use a separate Chrome profile on shared computers. Temporary diagnostic categories and timestamps stay in the browser session.</p>
+  <h2>Trading records and interactions</h2>
+  <p>Your journal can include symbols, trade results, balances, risk budgets, imported trade history, checklist responses, strategy notes, mindset selections and mistake tags. TradeHomie uses these details to show estimates, reminders and summaries of your decisions. These records can be included when you choose to sync. Avoid entering passwords or sensitive personal details in free-text fields.</p>
+  <p>The extension runs on TradingView chart pages. Pointer movement helps animate and reposition Homie. Keyboard handling keeps typing in Homie from triggering chart shortcuts. TradeHomie does not send pointer paths or keystroke histories to an analytics service.</p>
+  <h2>Accounts and storage</h2>
+  <p>When you request a new account, TradeHomie sends Supabase your confirmation that you are at least 18, the Terms version and the time you accepted them. We do not ask for your date of birth. Returning sign-in does not require a new confirmation.</p>
+  <p>Supabase provides authentication and database storage. Account records include your email, account ID, trial dates and subscription status. Earlier releases may also have stored checklist rules, trade details, notes, results and local screenshot references in your account.</p>
+  <p>Version 2 manual sync supports a snapshot of up to 4 MB. Removing an entry locally does not immediately remove a previously uploaded copy. Empty Trash and sync your changes to update the cloud journal.</p>
+  <h2>Website and external services</h2>
+  <p>Our static pages include no analytics scripts and set no advertising cookies. GitHub Pages serves the github.io site. Cloudflare serves previews hosted on pages.dev. The host receives connection details such as your IP address and the page requested. Visiting these pages does not upload your journal.</p>
+  <p>Reference rate requests send the currency pair to Frankfurter. The 2.3.4 local preview uses manual calendar entries and JSON imports. Earlier builds with optional calendar updates can request a weekly feed from Fair Economy. External services receive connection information. Neither request needs your journal or screenshots.</p>
 
   <h2>Payments</h2>
-  <p>Payments are handled entirely by <a href="https://dodopayments.com" target="_blank" rel="noopener">Dodo Payments</a>, our payment processor. We never see, store, or process your card details ourselves.</p>
+  <p>When you open checkout, TradeHomie shares your email and a reference with <a href="https://dodopayments.com">Dodo Payments</a>, the merchant of record. Test checkout uses a test order reference. The planned live checkout uses your account ID to match a subscription to your account. Dodo handles payment details and sends subscription updates to TradeHomie. TradeHomie does not store your card number.</p>
 
   <h2>Email delivery</h2>
-  <p>Sign-in codes are sent through Brevo, our email delivery provider. Brevo sees your email address and the code itself — nothing else about your account or trading activity.</p>
+  <p>Brevo delivers sign-in codes to your email address. Keep these codes private.</p>
 
+  <h2 id="limited-use">Chrome Web Store Limited Use</h2>
+  <p>TradeHomie's use and transfer of information received from Google APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+  <p>We use extension data to provide and improve the features described here. We limit transfers to providing those features, protecting accounts, meeting legal obligations and other uses permitted by that policy. We do not sell user data, use it for personalized advertising, or use it to determine creditworthiness or make lending decisions.</p>
   <h2>What we don't do</h2>
   <ul>
-    <li>No advertising trackers, no analytics scripts, no third-party tracking of any kind inside the extension.</li>
+    <li>The extension includes no advertising trackers or analytics scripts.</li>
     <li>We don't sell or share your data with anyone for marketing purposes.</li>
     <li>We don't give financial advice, and we don't use your data to generate trading signals.</li>
   </ul>
 
+  <h2>Retention and removal</h2>
+  <p>Signing out or reaching the end of a trial does not erase your journal. Records in Trash stay until you permanently delete them. A synced copy can remain until you upload the updated journal or your deletion request is completed.</p>
+  <p>In the updated preview, Account &gt; Device privacy &amp; storage &gt; Remove from this device signs you out and removes that account’s local journal, drafts, images and settings from this Chrome profile. Unsynced work is lost. Your separate local journal, other accounts, cloud records and exported files remain. Repeat on other devices if needed.</p>
+  <p>Where available, Account &gt; Delete account lets you request deletion or withdraw a pending request. The request stores your account ID and request time until withdrawal or account deletion. We review requests before removing the account and its cloud records. You can also contact support by email. Requesting deletion does not stop recurring payments. Cancel renewal through Dodo separately.</p>
   <h2>Your data, your control</h2>
-  <p>You can ask us to delete your account and all associated data at any time by emailing <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a>. We'll confirm once it's done.</p>
+  <p>To request account deletion or help accessing your records, email <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a> from your account address. We may need to verify ownership. Billing providers may retain records required by law. Account deletion does not erase local copies or exported files. Download anything you need before clearing local data.</p>
 
   <h2>Age</h2>
   <p>TradeHomie is intended for users who are at least 18 years old.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy changes, we'll update the date at the top of this page. Continuing to use TradeHomie after a change means you accept the update.</p>
+  <p>When this policy changes, we update the date above. The extension includes a copy of the policy packaged with that release.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a></p>
-</div>
+  <h2 id="contact">Operator and privacy requests</h2>
+  <p>TradeHomie is operated by an individual under the TradeHomie name. For privacy questions or to request a copy, correction or deletion of account data, email <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a> from your account address.</p>
+  <p>We use your email address, message and any attachments to verify and respond to your request. Include only what we need to investigate. Never send login codes, passwords or full card details.</p>
+</main>
 
 <footer class="site-footer">
   <div class="container">
     <span>Questions or support: <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a></span>
     <span class="footer-links">
-      <a href="./">TradeHomie</a>
+      <a href="./index.html#pricing">Pricing</a>
+      <a href="./index.html">TradeHomie</a>
       <a href="./terms.html">Terms &amp; Conditions</a>
     </span>
   </div>

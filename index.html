@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>TradeHomie — a pre-trade checklist for TradingView</title>
@@ -15,78 +17,105 @@
 <meta name="twitter:title" content="TradeHomie — a pre-trade checklist for TradingView" />
 <meta name="twitter:description" content="A pre-trade checklist, position-size calculator, and private local screenshot journal that floats over your TradingView chart." />
 <meta name="twitter:image" content="https://tradehomiecreator-sys.github.io/TradeHomie-Site/icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
 
 <header class="nav-bar">
   <div class="container">
-    <a class="nav-brand" href="./">
+    <a class="nav-brand" href="./index.html">
       <img src="./icon.png" alt="" width="28" height="28" />
       TradeHomie
     </a>
     <nav class="nav-links">
       <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#pricing">Pricing</a>
       <a class="nav-link" href="./privacy.html">Privacy</a>
       <a class="nav-link" href="./terms.html">Terms</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="#" rel="noopener">Add to Chrome</a>
+    <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/tradehomie/cdonmpfieokbhbcaidkfljmnjfkfkbfc" rel="noopener">Add to Chrome</a>
   </div>
 </header>
 
+<main id="content" tabindex="-1">
 <section class="hero">
   <div class="hero-mesh" aria-hidden="true"></div>
   <div class="container hero-content">
-    <span class="eyebrow">For TradingView</span>
-    <h1>Your homie for disciplined trading.</h1>
-    <p class="lead">TradeHomie floats over your TradingView chart and asks the questions you'd ask yourself on a good day — before you click buy or sell, not after.</p>
+    <span class="eyebrow">Chrome extension for TradingView</span>
+    <h1>Check your plan before you trade.</h1>
+    <p class="lead">Keep your rules, position sizing and journal beside your chart. Log the trades you take and the ones you skip.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#" rel="noopener">Add to Chrome</a>
-      <a class="btn btn-secondary" href="#features">See what's inside</a>
+      <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/tradehomie/cdonmpfieokbhbcaidkfljmnjfkfkbfc" rel="noopener">Add to Chrome</a>
+      <a class="btn btn-secondary" href="#pricing">Preview Pro pricing</a>
     </div>
   </div>
 </section>
 
 <section class="features-section" id="features">
   <div class="container">
-    <p class="section-eyebrow">What it does</p>
-    <h2>Four small habits, built into the chart.</h2>
+    <p class="section-eyebrow">Version 2 preview</p>
+    <h2>From your first check to your weekly review.</h2>
     <div class="feature-grid">
       <div class="feature-card">
         <h3 class="feature-title">Pre-trade checklist</h3>
-        <p class="feature-desc">Your own Entry Rules and Risk Management, plus a locked FOMO/Psychology list you can't quietly edit away.</p>
+        <p class="feature-desc">Switch strategies and check your entry and risk rules without leaving the chart.</p>
       </div>
       <div class="feature-card">
         <h3 class="feature-title">Position-size calculator</h3>
-        <p class="feature-desc">Capital, risk % and live FX rates, worked out for you before you size a trade.</p>
+        <p class="feature-desc">Estimate size from your stop distance, risk budget and costs. Use a reference exchange rate or enter your own.</p>
       </div>
       <div class="feature-card">
-        <h3 class="feature-title">Private local journal</h3>
-        <p class="feature-desc">Chart screenshots stay on your device only — never uploaded, ever.</p>
+        <h3 class="feature-title">A journal for every setup</h3>
+        <p class="feature-desc">Compare setups with custom fields and saved views. Sync journal records manually while keeping chart images on your device.</p>
       </div>
       <div class="feature-card">
-        <h3 class="feature-title">A daily mood check</h3>
-        <p class="feature-desc">A quick, awareness-only check-in on how you're feeling before you trade.</p>
+        <h3 class="feature-title">Daily and weekly coaching</h3>
+        <p class="feature-desc">Review yesterday’s decisions and see which mistakes keep coming up in your weekly recap.</p>
       </div>
     </div>
   </div>
 </section>
 
+<section class="pricing container" id="pricing" aria-labelledby="plan">
+  <div class="plan-card">
+    <div>
+      <p class="plan-tag">VERSION 2 PREVIEW</p>
+      <h2 id="plan">TradeHomie Pro</h2>
+      <p class="price"><strong>$13.99</strong> USD / month</p>
+      <p>Planned monthly price. Checkout will show the total in your billing currency, including applicable taxes.</p>
+      <a href="./terms.html#billing">Cancellation and refunds</a>
+    </div>
+    <div>
+      <h3>Try Pro for 7 days</h3>
+      <p>New accounts get full access. No card required. Your trial ends without a charge.</p>
+      <p>Only a paid subscription renews monthly. Cancel before renewal to keep access through the paid period and stop the next charge.</p>
+      <p>Payments and renewals are generally non-refundable, including unused time. Applicable law and Dodo Payments’ buyer terms take precedence.</p>
+    </div>
+  </div>
+  <p class="availability">Pro checkout is in testing. The Chrome Web Store link opens the current release.</p>
+  <details><summary>What happens when my trial ends?</summary><p>Your journal becomes read-only. You can review and download existing records on this device. Logging new decisions and syncing require active access.</p></details>
+  <details><summary>Does sync back up my screenshots?</summary><p>No. Manual sync covers up to 4 MB of journal data per snapshot. Download a JSON backup with screenshots before removing the extension or switching devices. Drafts stay on the original device.</p></details>
+  <details><summary>Can TradeHomie place orders?</summary><p>No. TradeHomie records your decisions. Check position estimates and account limits with your broker before trading.</p></details>
+</section>
+
 <section class="disclaimer-band">
   <div class="container">
-    <p><strong>TradeHomie doesn't give financial advice.</strong> It helps you stay aware of your own process. Nothing in the extension tells you what to buy, sell, or when — that call is always yours.</p>
+    <p>TradeHomie is independent of TradingView, brokers and prop firms. TradingView does not sponsor or endorse it.</p>
+    <p><strong>TradeHomie doesn't give financial advice or trading signals.</strong> Coaching reflects your journal entries. Past results cannot predict future returns.</p>
   </div>
 </section>
 
+</main>
 <footer class="site-footer">
   <div class="container">
-    <span>Questions or support: <a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a></span>
+    <span>TradeHomie · Independently operated<br><a href="mailto:tradehomie.creator@gmail.com">tradehomie.creator@gmail.com</a></span>
     <span class="footer-links">
+      <a href="#pricing">Pricing</a>
       <a href="./privacy.html">Privacy Policy</a>
+      <a href="./privacy.html#contact">Data requests</a>
       <a href="./terms.html">Terms &amp; Conditions</a>
+      <a href="./terms.html#billing">Cancellation &amp; refunds</a>
     </span>
   </div>
 </footer>
